@@ -1,5 +1,12 @@
 Revision 
 
 27thSep : 
-1) Schedulers - Multiple Schedulers
+1) Schedulers - Multiple Schedulers-----> onlt gives nodeName to still to be scheduled pods ....and kubelet run that pod on give node. In Pod yaml we can define we want to schedule this pod with our default scheduler or custom scheduler
+
+
 2) Admission Controller ---> intercepts requests after authentication and authorization made by kube-api server before the object is persisted in etcd
+
+    1) Validation Admission Controller ---> validates the pod manifest if it wrong hostPath
+    2) Mutating Admission Controller ----> inject a side car container
+    
+    

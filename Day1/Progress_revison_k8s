@@ -1,0 +1,5 @@
+Revision 
+
+27thSep : 
+1) Schedulers - Multiple Schedulers
+2) Admission Controller ---> intercepts requests after authentication and authorization made by kube-api server before the object is persisted in etcd
